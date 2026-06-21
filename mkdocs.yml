@@ -1,0 +1,8 @@
+site_name: "Система управления пользователями"
+theme: "material"
+plugins:
+  - mkdocstrings
+
+nav:
+  - Главная: index.md
+  - API: api.md

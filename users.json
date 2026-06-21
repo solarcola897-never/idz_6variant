@@ -1,0 +1,7963 @@
+{
+  "william": {
+    "role": "user",
+    "resources": [
+      "db5"
+    ]
+  },
+  "melissa": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db1",
+      "db5",
+      "server5"
+    ]
+  },
+  "dustin": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "server5",
+      "storage2",
+      "db5",
+      "api4"
+    ]
+  },
+  "alexander": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "server2",
+      "server1",
+      "db4"
+    ]
+  },
+  "faith": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "server1",
+      "storage2",
+      "server3",
+      "api2"
+    ]
+  },
+  "steven": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "storage2"
+    ]
+  },
+  "allen": {
+    "role": "moderator",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "matthew": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "db3",
+      "server1",
+      "storage3"
+    ]
+  },
+  "amber": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "api3",
+      "db4",
+      "server1"
+    ]
+  },
+  "helen": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "storage2",
+      "server5",
+      "storage1"
+    ]
+  },
+  "jennifer": {
+    "role": "moderator",
+    "resources": [
+      "api4"
+    ]
+  },
+  "jeffrey": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "storage3"
+    ]
+  },
+  "angela": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "db5",
+      "db4",
+      "api1"
+    ]
+  },
+  "michelle": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server4"
+    ]
+  },
+  "jason": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "db5",
+      "storage3"
+    ]
+  },
+  "jennifer661": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "api4"
+    ]
+  },
+  "tracey": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "db5",
+      "db4"
+    ]
+  },
+  "jeremy": {
+    "role": "guest",
+    "resources": [
+      "server1"
+    ]
+  },
+  "albert": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "server2"
+    ]
+  },
+  "miranda": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "server1",
+      "storage2",
+      "db5"
+    ]
+  },
+  "christine": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "server4",
+      "api3",
+      "server1"
+    ]
+  },
+  "janice": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "server5"
+    ]
+  },
+  "james": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "storage1",
+      "db1",
+      "storage3",
+      "api3"
+    ]
+  },
+  "christy": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "server5",
+      "db3",
+      "api4",
+      "storage1"
+    ]
+  },
+  "rebecca": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "api2",
+      "api3"
+    ]
+  },
+  "devin": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "server3",
+      "api2",
+      "storage3"
+    ]
+  },
+  "kelly": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "api3",
+      "api2"
+    ]
+  },
+  "steven64": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db5"
+    ]
+  },
+  "benjamin": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "storage3",
+      "api1",
+      "server1"
+    ]
+  },
+  "laurie": {
+    "role": "admin",
+    "resources": [
+      "server4"
+    ]
+  },
+  "jodi": {
+    "role": "user",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "joshua": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "storage2",
+      "api2"
+    ]
+  },
+  "krystal": {
+    "role": "guest",
+    "resources": [
+      "api2"
+    ]
+  },
+  "tim": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "db1",
+      "api1",
+      "server4"
+    ]
+  },
+  "mark": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "storage3",
+      "storage1",
+      "server1"
+    ]
+  },
+  "julie": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "storage3",
+      "api2",
+      "api3",
+      "api1"
+    ]
+  },
+  "leroy": {
+    "role": "admin",
+    "resources": [
+      "api3"
+    ]
+  },
+  "scott": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "storage3",
+      "api4"
+    ]
+  },
+  "michael": {
+    "role": "user",
+    "resources": [
+      "api3"
+    ]
+  },
+  "thomas": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "api4",
+      "storage2"
+    ]
+  },
+  "steven10": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "storage1",
+      "server4"
+    ]
+  },
+  "nathaniel": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "api4"
+    ]
+  },
+  "brendan": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server5",
+      "server1",
+      "db3",
+      "storage1"
+    ]
+  },
+  "travis": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db1",
+      "db3"
+    ]
+  },
+  "stacy": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "storage3",
+      "api2",
+      "storage2"
+    ]
+  },
+  "kimberly": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "api2",
+      "server4",
+      "db4",
+      "api1"
+    ]
+  },
+  "kathryn": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "api1"
+    ]
+  },
+  "michael479": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "api2"
+    ]
+  },
+  "david": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "api3"
+    ]
+  },
+  "jeanne": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "db3"
+    ]
+  },
+  "scott504": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db3",
+      "api4",
+      "server2"
+    ]
+  },
+  "rebecca713": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "db4",
+      "storage1",
+      "api3"
+    ]
+  },
+  "michael64": {
+    "role": "user",
+    "resources": [
+      "db2"
+    ]
+  },
+  "eugene": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "api2",
+      "api3"
+    ]
+  },
+  "robert": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "api4",
+      "db4"
+    ]
+  },
+  "isabella": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "storage1",
+      "api2",
+      "server5",
+      "api3"
+    ]
+  },
+  "rita": {
+    "role": "user",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "sarah": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "storage2",
+      "db1"
+    ]
+  },
+  "dylan": {
+    "role": "admin",
+    "resources": [
+      "db1"
+    ]
+  },
+  "brian": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "db2"
+    ]
+  },
+  "laura": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db1"
+    ]
+  },
+  "christina": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api2"
+    ]
+  },
+  "curtis": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "storage3",
+      "server4",
+      "server3",
+      "api4"
+    ]
+  },
+  "joshua701": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "db4",
+      "db1"
+    ]
+  },
+  "lisa": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "db1",
+      "server2"
+    ]
+  },
+  "michelle338": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "db3",
+      "server5",
+      "server3"
+    ]
+  },
+  "steven198": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "server1",
+      "db5"
+    ]
+  },
+  "jose": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "server5",
+      "api4"
+    ]
+  },
+  "dylan97": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "storage3"
+    ]
+  },
+  "gary": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "db1"
+    ]
+  },
+  "molly": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "api2",
+      "storage3",
+      "db1"
+    ]
+  },
+  "larry": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "storage2",
+      "api1",
+      "server2",
+      "api4"
+    ]
+  },
+  "sara": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "api3",
+      "storage3",
+      "server2"
+    ]
+  },
+  "nicholas": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "api4",
+      "db1"
+    ]
+  },
+  "lauren": {
+    "role": "moderator",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "rhonda": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "storage1",
+      "storage2",
+      "db5",
+      "api4"
+    ]
+  },
+  "lori": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "storage3",
+      "server3",
+      "storage1"
+    ]
+  },
+  "amber271": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "db5"
+    ]
+  },
+  "valerie": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db2",
+      "api3",
+      "server2",
+      "server4"
+    ]
+  },
+  "casey": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "db3"
+    ]
+  },
+  "ashley": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "server2",
+      "db3"
+    ]
+  },
+  "gary476": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "db3"
+    ]
+  },
+  "gary555": {
+    "role": "user",
+    "resources": [
+      "server3"
+    ]
+  },
+  "randy": {
+    "role": "moderator",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "michael529": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "server5",
+      "server4",
+      "api1",
+      "api2"
+    ]
+  },
+  "daniel": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server2",
+      "storage3",
+      "server4",
+      "api4"
+    ]
+  },
+  "robert520": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db3"
+    ]
+  },
+  "michael506": {
+    "role": "guest",
+    "resources": [
+      "server1"
+    ]
+  },
+  "gary401": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "server4"
+    ]
+  },
+  "joseph": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "server1",
+      "api3"
+    ]
+  },
+  "kayla": {
+    "role": "guest",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "tracy": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "storage1",
+      "db4",
+      "storage2",
+      "api1"
+    ]
+  },
+  "sydney": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "server5"
+    ]
+  },
+  "todd": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "api1",
+      "db5",
+      "server2"
+    ]
+  },
+  "mark97": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "api3",
+      "server2",
+      "db5"
+    ]
+  },
+  "sarah920": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "api2",
+      "server1",
+      "storage3"
+    ]
+  },
+  "patrick": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api2"
+    ]
+  },
+  "kelly481": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "server5",
+      "server2"
+    ]
+  },
+  "timothy": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "storage3"
+    ]
+  },
+  "rebecca601": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db5",
+      "storage1",
+      "db1",
+      "db2"
+    ]
+  },
+  "christopher": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server1",
+      "db2",
+      "api2"
+    ]
+  },
+  "michelle795": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "db3",
+      "api1",
+      "server2",
+      "db2"
+    ]
+  },
+  "andrew": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "db3"
+    ]
+  },
+  "christina676": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api2"
+    ]
+  },
+  "gregory": {
+    "role": "guest",
+    "resources": [
+      "api1"
+    ]
+  },
+  "charles": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "server1",
+      "storage3",
+      "db2",
+      "api2"
+    ]
+  },
+  "shannon": {
+    "role": "guest",
+    "resources": [
+      "server2"
+    ]
+  },
+  "elizabeth": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "storage3",
+      "storage2",
+      "server2",
+      "server4"
+    ]
+  },
+  "carl": {
+    "role": "guest",
+    "resources": [
+      "server2"
+    ]
+  },
+  "robert892": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "api3",
+      "db1",
+      "api1",
+      "db4"
+    ]
+  },
+  "brandy": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "db5"
+    ]
+  },
+  "jason753": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "api4"
+    ]
+  },
+  "emily": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "server3",
+      "server5",
+      "server2"
+    ]
+  },
+  "bonnie": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "storage2",
+      "server5",
+      "storage3",
+      "storage1"
+    ]
+  },
+  "carrie": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server4",
+      "server2",
+      "server3",
+      "db4"
+    ]
+  },
+  "laura276": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "db1",
+      "db4"
+    ]
+  },
+  "melissa892": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "db1",
+      "api2",
+      "storage3"
+    ]
+  },
+  "mitchell": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server2"
+    ]
+  },
+  "loretta": {
+    "role": "guest",
+    "resources": [
+      "db1"
+    ]
+  },
+  "randy234": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "storage1",
+      "api3"
+    ]
+  },
+  "karen": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "server5",
+      "server2"
+    ]
+  },
+  "kara": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "server5",
+      "db1",
+      "api1"
+    ]
+  },
+  "bryan": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "api3",
+      "server5"
+    ]
+  },
+  "anna": {
+    "role": "guest",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "brandon": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "api4",
+      "db5",
+      "storage2"
+    ]
+  },
+  "robin": {
+    "role": "admin",
+    "resources": [
+      "db1"
+    ]
+  },
+  "linda": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "server1",
+      "db4",
+      "db2",
+      "server5"
+    ]
+  },
+  "april": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "storage3",
+      "server5"
+    ]
+  },
+  "sarah242": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "server4",
+      "db1",
+      "storage1"
+    ]
+  },
+  "jennifer810": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "db1",
+      "server2",
+      "storage3"
+    ]
+  },
+  "denise": {
+    "role": "admin",
+    "resources": [
+      "db4"
+    ]
+  },
+  "george": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "db1"
+    ]
+  },
+  "adam": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "storage1",
+      "api4",
+      "server2"
+    ]
+  },
+  "cristina": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "server3",
+      "db5",
+      "db3",
+      "db1"
+    ]
+  },
+  "michael757": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "server5",
+      "db3",
+      "api3"
+    ]
+  },
+  "tammy": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "server5",
+      "server3",
+      "api4"
+    ]
+  },
+  "shawn": {
+    "role": "admin",
+    "resources": [
+      "db4"
+    ]
+  },
+  "nancy": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "api3"
+    ]
+  },
+  "juan": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "api2",
+      "db5",
+      "storage3"
+    ]
+  },
+  "patricia": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api2",
+      "server3",
+      "api4"
+    ]
+  },
+  "sharon": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "db3",
+      "db5",
+      "api2",
+      "server5"
+    ]
+  },
+  "leslie": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api1",
+      "db1",
+      "server4"
+    ]
+  },
+  "teresa": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db1",
+      "server5"
+    ]
+  },
+  "natasha": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "storage2",
+      "db2"
+    ]
+  },
+  "michele": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage3"
+    ]
+  },
+  "philip": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "db1",
+      "server2"
+    ]
+  },
+  "dale": {
+    "role": "user",
+    "resources": [
+      "server1"
+    ]
+  },
+  "michael828": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "api1"
+    ]
+  },
+  "mark23": {
+    "role": "admin",
+    "resources": [
+      "db5"
+    ]
+  },
+  "justin": {
+    "role": "moderator",
+    "resources": [
+      "server3"
+    ]
+  },
+  "david704": {
+    "role": "guest",
+    "resources": [
+      "server4"
+    ]
+  },
+  "stacy938": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "api2"
+    ]
+  },
+  "michelle655": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "api3",
+      "db4",
+      "storage3",
+      "db3"
+    ]
+  },
+  "kathy": {
+    "role": "admin",
+    "resources": [
+      "db2"
+    ]
+  },
+  "ralph": {
+    "role": "moderator",
+    "resources": [
+      "server2"
+    ]
+  },
+  "patricia320": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "db2",
+      "storage1"
+    ]
+  },
+  "dana": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "db5"
+    ]
+  },
+  "andrea": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server4"
+    ]
+  },
+  "john": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server5",
+      "storage2",
+      "server1",
+      "api1"
+    ]
+  },
+  "ronald": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "db4",
+      "server5",
+      "server3"
+    ]
+  },
+  "brandy684": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "server5",
+      "api3"
+    ]
+  },
+  "tanya": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage2",
+      "api3"
+    ]
+  },
+  "leah": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "api3",
+      "server5",
+      "api2"
+    ]
+  },
+  "justin494": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "api1"
+    ]
+  },
+  "juan157": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "server4"
+    ]
+  },
+  "matthew674": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "storage1",
+      "server1"
+    ]
+  },
+  "melanie": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "server4",
+      "api2",
+      "server1"
+    ]
+  },
+  "molly485": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "api1",
+      "api2"
+    ]
+  },
+  "ashlee": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "db2",
+      "server3",
+      "db1",
+      "db4"
+    ]
+  },
+  "leah244": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "server2",
+      "storage2",
+      "api2"
+    ]
+  },
+  "andrea135": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "api2",
+      "server5",
+      "db4"
+    ]
+  },
+  "vicki": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "api1"
+    ]
+  },
+  "john839": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "db3"
+    ]
+  },
+  "beth": {
+    "role": "user",
+    "resources": [
+      "db2"
+    ]
+  },
+  "david449": {
+    "role": "user",
+    "resources": [
+      "db5"
+    ]
+  },
+  "ryan": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "api3",
+      "api4"
+    ]
+  },
+  "kimberly607": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "db3",
+      "server4",
+      "server1"
+    ]
+  },
+  "michael999": {
+    "role": "admin",
+    "resources": [
+      "api1"
+    ]
+  },
+  "john99": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "db3"
+    ]
+  },
+  "emma": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "storage2"
+    ]
+  },
+  "meghan": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "storage3",
+      "db5"
+    ]
+  },
+  "joshua696": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "db3"
+    ]
+  },
+  "nancy554": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "api1",
+      "db3",
+      "server1"
+    ]
+  },
+  "jason16": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api2",
+      "server1",
+      "api1"
+    ]
+  },
+  "casey325": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "storage2",
+      "storage3"
+    ]
+  },
+  "adrienne": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "storage1",
+      "db3"
+    ]
+  },
+  "richard": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "storage2",
+      "db1",
+      "api3"
+    ]
+  },
+  "jennifer940": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api3",
+      "storage1"
+    ]
+  },
+  "kenneth": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "api3"
+    ]
+  },
+  "danielle": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "server4",
+      "api1",
+      "db3"
+    ]
+  },
+  "carl806": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "server1"
+    ]
+  },
+  "noah": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage3"
+    ]
+  },
+  "sarah807": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "db3",
+      "server5",
+      "api2",
+      "api4"
+    ]
+  },
+  "donna": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "api2",
+      "server3"
+    ]
+  },
+  "breanna": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "server2",
+      "api4",
+      "api1"
+    ]
+  },
+  "kiara": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "storage2",
+      "db4",
+      "db2",
+      "server1"
+    ]
+  },
+  "nicole": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "server4",
+      "db3",
+      "db1"
+    ]
+  },
+  "rebecca757": {
+    "role": "moderator",
+    "resources": [
+      "db3"
+    ]
+  },
+  "mario": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "storage2"
+    ]
+  },
+  "dillon": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "storage1"
+    ]
+  },
+  "stacy525": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db1",
+      "server3",
+      "storage1",
+      "api2"
+    ]
+  },
+  "katrina": {
+    "role": "guest",
+    "resources": [
+      "db5"
+    ]
+  },
+  "lisa818": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "api1"
+    ]
+  },
+  "kimberly636": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "db3",
+      "server3"
+    ]
+  },
+  "susan": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "api3"
+    ]
+  },
+  "alexandra": {
+    "role": "moderator",
+    "resources": [
+      "db3"
+    ]
+  },
+  "kaylee": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db1"
+    ]
+  },
+  "james974": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server3"
+    ]
+  },
+  "randall": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "server4",
+      "db1",
+      "db3",
+      "api1"
+    ]
+  },
+  "laurie131": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db1",
+      "api4"
+    ]
+  },
+  "richard399": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "db2",
+      "server1"
+    ]
+  },
+  "james603": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "db1",
+      "db3"
+    ]
+  },
+  "jeffrey570": {
+    "role": "user",
+    "resources": [
+      "server3"
+    ]
+  },
+  "gregory929": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "nicole538": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "api1",
+      "server1",
+      "storage1",
+      "db4"
+    ]
+  },
+  "joshua146": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "server5",
+      "server3",
+      "db2",
+      "api2"
+    ]
+  },
+  "mark897": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "server2"
+    ]
+  },
+  "nancy58": {
+    "role": "moderator",
+    "resources": [
+      "api4"
+    ]
+  },
+  "stacey": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "api4",
+      "db3"
+    ]
+  },
+  "matthew977": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "api4"
+    ]
+  },
+  "tyrone": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "server2",
+      "storage1",
+      "server4",
+      "db4"
+    ]
+  },
+  "michael389": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "db3",
+      "db2",
+      "server2",
+      "storage2"
+    ]
+  },
+  "eric": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db2",
+      "server2"
+    ]
+  },
+  "michele878": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "api1",
+      "storage3",
+      "server1",
+      "api3"
+    ]
+  },
+  "leslie912": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "api3",
+      "server1"
+    ]
+  },
+  "edward": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "api2",
+      "api1",
+      "storage1",
+      "db1"
+    ]
+  },
+  "adam838": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server2"
+    ]
+  },
+  "antonio": {
+    "role": "moderator",
+    "resources": [
+      "server4"
+    ]
+  },
+  "susan829": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "storage1",
+      "server5",
+      "server3",
+      "db2"
+    ]
+  },
+  "robert804": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "storage3",
+      "storage1",
+      "api4"
+    ]
+  },
+  "bailey": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "db2",
+      "storage1",
+      "api3"
+    ]
+  },
+  "chad": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api3",
+      "server1"
+    ]
+  },
+  "jody": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "db1"
+    ]
+  },
+  "david336": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db3",
+      "server4",
+      "api3"
+    ]
+  },
+  "erik": {
+    "role": "user",
+    "resources": [
+      "server1"
+    ]
+  },
+  "susan516": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "db1"
+    ]
+  },
+  "raymond": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api4",
+      "server1"
+    ]
+  },
+  "max": {
+    "role": "user",
+    "resources": [
+      "api3"
+    ]
+  },
+  "tracy123": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "storage2",
+      "db5",
+      "server2",
+      "storage1"
+    ]
+  },
+  "benjamin149": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "storage1",
+      "storage2",
+      "api3",
+      "db3"
+    ]
+  },
+  "william315": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db5"
+    ]
+  },
+  "jaclyn": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "api4",
+      "storage2",
+      "db4"
+    ]
+  },
+  "sarah979": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "server1"
+    ]
+  },
+  "robert582": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db2",
+      "server4"
+    ]
+  },
+  "courtney": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "db3",
+      "storage3"
+    ]
+  },
+  "marilyn": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server4",
+      "server5",
+      "storage3"
+    ]
+  },
+  "donald": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "storage2"
+    ]
+  },
+  "donna289": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "db4",
+      "server1",
+      "storage3"
+    ]
+  },
+  "matthew186": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db1",
+      "server4"
+    ]
+  },
+  "norma": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "megan": {
+    "role": "admin",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "mindy": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "api1",
+      "db5",
+      "api2",
+      "server4"
+    ]
+  },
+  "melinda": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "server5",
+      "db2",
+      "db1",
+      "storage3"
+    ]
+  },
+  "jeffrey153": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "db1",
+      "api4",
+      "db5"
+    ]
+  },
+  "matthew880": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server1"
+    ]
+  },
+  "laura144": {
+    "role": "moderator",
+    "resources": [
+      "db1"
+    ]
+  },
+  "paul": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "server2",
+      "db3",
+      "db1"
+    ]
+  },
+  "courtney526": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "storage2"
+    ]
+  },
+  "joshua555": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server1",
+      "server5",
+      "server4",
+      "db5"
+    ]
+  },
+  "laura106": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "api4",
+      "server4"
+    ]
+  },
+  "jordan": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "api4",
+      "api3",
+      "storage2",
+      "db3"
+    ]
+  },
+  "rebecca333": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "db2",
+      "server4",
+      "api2",
+      "server2"
+    ]
+  },
+  "michael543": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "server2",
+      "api3",
+      "db4",
+      "api2"
+    ]
+  },
+  "matthew813": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "server5",
+      "server1"
+    ]
+  },
+  "isaac": {
+    "role": "user",
+    "resources": [
+      "server2"
+    ]
+  },
+  "selena": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "db3",
+      "server5",
+      "storage3"
+    ]
+  },
+  "james981": {
+    "role": "guest",
+    "resources": [
+      "db4"
+    ]
+  },
+  "noah362": {
+    "role": "admin",
+    "resources": [
+      "api4"
+    ]
+  },
+  "kevin": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "db1",
+      "db5"
+    ]
+  },
+  "stephanie": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "db3",
+      "api3",
+      "api2"
+    ]
+  },
+  "kristine": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "storage1",
+      "db3"
+    ]
+  },
+  "rebecca873": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "api3"
+    ]
+  },
+  "linda612": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "server5",
+      "db5",
+      "storage1",
+      "api2"
+    ]
+  },
+  "michaela": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "server1"
+    ]
+  },
+  "monique": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "storage2",
+      "api2",
+      "db3",
+      "server4"
+    ]
+  },
+  "rodney": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "api2"
+    ]
+  },
+  "robert433": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "api2",
+      "server4",
+      "db5"
+    ]
+  },
+  "maria": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "api4",
+      "storage3",
+      "db3"
+    ]
+  },
+  "erika": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "db1",
+      "server2"
+    ]
+  },
+  "brenda": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "storage1",
+      "server4"
+    ]
+  },
+  "stephanie782": {
+    "role": "moderator",
+    "resources": [
+      "api4"
+    ]
+  },
+  "amy": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "api2",
+      "db4",
+      "api4",
+      "server5"
+    ]
+  },
+  "jeremy381": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "server2",
+      "api1",
+      "api4",
+      "db5"
+    ]
+  },
+  "christopher308": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "server5",
+      "storage2"
+    ]
+  },
+  "brian491": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "api4"
+    ]
+  },
+  "amy868": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db2"
+    ]
+  },
+  "william182": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db5",
+      "db2",
+      "server2"
+    ]
+  },
+  "jesse": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "storage3"
+    ]
+  },
+  "susan499": {
+    "role": "guest",
+    "resources": [
+      "db5"
+    ]
+  },
+  "hannah": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "server4"
+    ]
+  },
+  "holly": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server4"
+    ]
+  },
+  "timothy836": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "db4",
+      "db3",
+      "server3",
+      "server5"
+    ]
+  },
+  "frank": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "db2",
+      "db1"
+    ]
+  },
+  "patrick70": {
+    "role": "moderator",
+    "resources": [
+      "db2"
+    ]
+  },
+  "jonathan": {
+    "role": "moderator",
+    "resources": [
+      "server2"
+    ]
+  },
+  "kirk": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "storage3",
+      "api1",
+      "db5",
+      "db3"
+    ]
+  },
+  "tanya766": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "db5",
+      "api2",
+      "api4",
+      "api1"
+    ]
+  },
+  "courtney126": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "db2",
+      "api4",
+      "server4",
+      "api3"
+    ]
+  },
+  "chad706": {
+    "role": "user",
+    "resources": [
+      "db4"
+    ]
+  },
+  "brandi": {
+    "role": "moderator",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "danielle382": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "storage3",
+      "db1",
+      "server2",
+      "storage1"
+    ]
+  },
+  "james789": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "db2",
+      "storage3",
+      "api3",
+      "db5"
+    ]
+  },
+  "katherine": {
+    "role": "user",
+    "resources": [
+      "db1"
+    ]
+  },
+  "charles922": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "api4",
+      "server2"
+    ]
+  },
+  "jeff": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "storage1"
+    ]
+  },
+  "austin": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "storage2"
+    ]
+  },
+  "joanne": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "server4",
+      "db1",
+      "storage2",
+      "db5"
+    ]
+  },
+  "jon": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api3"
+    ]
+  },
+  "robert99": {
+    "role": "guest",
+    "resources": [
+      "db2"
+    ]
+  },
+  "jessica": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "storage2",
+      "api1"
+    ]
+  },
+  "beth721": {
+    "role": "moderator",
+    "resources": [
+      "server2",
+      "server4",
+      "server1",
+      "api2"
+    ]
+  },
+  "connie": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "server5"
+    ]
+  },
+  "kayla498": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db1",
+      "db3",
+      "db2",
+      "api1"
+    ]
+  },
+  "noah69": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "db4",
+      "server1",
+      "api3"
+    ]
+  },
+  "chelsea": {
+    "role": "moderator",
+    "resources": [
+      "server5"
+    ]
+  },
+  "joshua19": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "api2",
+      "server1",
+      "storage1",
+      "api4"
+    ]
+  },
+  "victoria": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "db5"
+    ]
+  },
+  "mark911": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "server5",
+      "db3",
+      "db5",
+      "db4"
+    ]
+  },
+  "lisa10": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "db4",
+      "api3"
+    ]
+  },
+  "paul66": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "storage2",
+      "db4"
+    ]
+  },
+  "kevin453": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "db1",
+      "db3",
+      "api1",
+      "db2"
+    ]
+  },
+  "keith": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "db2"
+    ]
+  },
+  "matthew45": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "db4",
+      "storage3",
+      "db1",
+      "server2"
+    ]
+  },
+  "donna196": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api3",
+      "server3",
+      "api4",
+      "api2"
+    ]
+  },
+  "james219": {
+    "role": "guest",
+    "resources": [
+      "db1"
+    ]
+  },
+  "mason": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "storage1",
+      "server1",
+      "storage2",
+      "api3"
+    ]
+  },
+  "william234": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "storage2"
+    ]
+  },
+  "joseph320": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "storage2",
+      "server2"
+    ]
+  },
+  "joseph143": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "storage2",
+      "db3"
+    ]
+  },
+  "ashley741": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "storage3",
+      "db1",
+      "db5"
+    ]
+  },
+  "tracy88": {
+    "role": "guest",
+    "resources": [
+      "server2"
+    ]
+  },
+  "stephen": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "db2"
+    ]
+  },
+  "kimberly540": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db2"
+    ]
+  },
+  "danielle597": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "server5"
+    ]
+  },
+  "amanda": {
+    "role": "moderator",
+    "resources": [
+      "api2"
+    ]
+  },
+  "wayne": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "server5",
+      "storage3",
+      "db5",
+      "api4"
+    ]
+  },
+  "jessica698": {
+    "role": "moderator",
+    "resources": [
+      "server4"
+    ]
+  },
+  "shannon822": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "db1",
+      "server2"
+    ]
+  },
+  "chad244": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "api4",
+      "server3",
+      "db1"
+    ]
+  },
+  "tyler": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server3"
+    ]
+  },
+  "lisa699": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "storage1"
+    ]
+  },
+  "shannon228": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api2",
+      "api1"
+    ]
+  },
+  "kristin": {
+    "role": "user",
+    "resources": [
+      "api3"
+    ]
+  },
+  "julie74": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "api4"
+    ]
+  },
+  "barbara": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "server5"
+    ]
+  },
+  "makayla": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "server5",
+      "db5",
+      "api3"
+    ]
+  },
+  "deborah": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "server3",
+      "api4",
+      "db5",
+      "server1"
+    ]
+  },
+  "brian591": {
+    "role": "admin",
+    "resources": [
+      "db3"
+    ]
+  },
+  "lisa221": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "db5",
+      "api1",
+      "server4",
+      "api2"
+    ]
+  },
+  "kristina": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db2",
+      "server2",
+      "api2",
+      "storage3"
+    ]
+  },
+  "brett": {
+    "role": "moderator",
+    "resources": [
+      "server5"
+    ]
+  },
+  "jerry": {
+    "role": "guest",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "thomas215": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "api3",
+      "db3",
+      "db2"
+    ]
+  },
+  "travis680": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "server4",
+      "api1",
+      "db1"
+    ]
+  },
+  "laura427": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "storage3",
+      "api2"
+    ]
+  },
+  "jason558": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server4"
+    ]
+  },
+  "jonathan554": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "db3"
+    ]
+  },
+  "vanessa": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "api4",
+      "db1",
+      "server4"
+    ]
+  },
+  "levi": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "api3",
+      "storage2"
+    ]
+  },
+  "christopher669": {
+    "role": "admin",
+    "resources": [
+      "db5"
+    ]
+  },
+  "virginia": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "storage1"
+    ]
+  },
+  "jessica990": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "server4"
+    ]
+  },
+  "paul41": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db4"
+    ]
+  },
+  "mark475": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "server2",
+      "api2",
+      "db1",
+      "server5"
+    ]
+  },
+  "megan627": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "storage2",
+      "server5",
+      "storage1",
+      "db3"
+    ]
+  },
+  "jeremy514": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db1",
+      "api1",
+      "server3"
+    ]
+  },
+  "beth981": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "db3"
+    ]
+  },
+  "chloe": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "server2",
+      "storage3"
+    ]
+  },
+  "dennis": {
+    "role": "guest",
+    "resources": [
+      "server3"
+    ]
+  },
+  "kendra": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "api3",
+      "db4",
+      "server1",
+      "api4"
+    ]
+  },
+  "eric460": {
+    "role": "user",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "brenda317": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server3",
+      "api4"
+    ]
+  },
+  "daniel271": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "storage1",
+      "storage2",
+      "db2",
+      "api1"
+    ]
+  },
+  "samuel": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db1",
+      "server2"
+    ]
+  },
+  "jack": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server4"
+    ]
+  },
+  "danielle725": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "server1",
+      "server2"
+    ]
+  },
+  "rachel": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "storage2",
+      "db3",
+      "api2",
+      "server4"
+    ]
+  },
+  "shelby": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "storage2",
+      "api3"
+    ]
+  },
+  "eric208": {
+    "role": "guest",
+    "resources": [
+      "api4"
+    ]
+  },
+  "jack883": {
+    "role": "admin",
+    "resources": [
+      "server2"
+    ]
+  },
+  "lauren176": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "api1"
+    ]
+  },
+  "kimberly151": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "api2",
+      "storage3"
+    ]
+  },
+  "joseph739": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "api2",
+      "server3",
+      "api1"
+    ]
+  },
+  "joseph209": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "db4",
+      "api3",
+      "storage1",
+      "db5"
+    ]
+  },
+  "kara301": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "api2"
+    ]
+  },
+  "michelle630": {
+    "role": "guest",
+    "resources": [
+      "server1"
+    ]
+  },
+  "tammy238": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server2",
+      "api4",
+      "server4"
+    ]
+  },
+  "jennifer267": {
+    "role": "moderator",
+    "resources": [
+      "db2"
+    ]
+  },
+  "richard901": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server2"
+    ]
+  },
+  "jonathan851": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "db5",
+      "storage2",
+      "storage3",
+      "db2"
+    ]
+  },
+  "brittany": {
+    "role": "admin",
+    "resources": [
+      "db5"
+    ]
+  },
+  "amber907": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server3",
+      "api1"
+    ]
+  },
+  "maria858": {
+    "role": "guest",
+    "resources": [
+      "server2"
+    ]
+  },
+  "steven735": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "storage1"
+    ]
+  },
+  "allen647": {
+    "role": "user",
+    "resources": [
+      "server3"
+    ]
+  },
+  "christopher408": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "db3",
+      "storage3",
+      "db1"
+    ]
+  },
+  "james727": {
+    "role": "moderator",
+    "resources": [
+      "api2"
+    ]
+  },
+  "adam794": {
+    "role": "admin",
+    "resources": [
+      "db5"
+    ]
+  },
+  "jessica692": {
+    "role": "moderator",
+    "resources": [
+      "server2",
+      "storage2",
+      "server1",
+      "storage3",
+      "db5"
+    ]
+  },
+  "erika531": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "server5"
+    ]
+  },
+  "richard751": {
+    "role": "guest",
+    "resources": [
+      "db4"
+    ]
+  },
+  "courtney290": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "api4",
+      "db2"
+    ]
+  },
+  "christopher803": {
+    "role": "guest",
+    "resources": [
+      "api3"
+    ]
+  },
+  "charlene": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "db1"
+    ]
+  },
+  "laura1": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db3",
+      "db1"
+    ]
+  },
+  "brooke": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "server2",
+      "db5"
+    ]
+  },
+  "wesley": {
+    "role": "guest",
+    "resources": [
+      "server5"
+    ]
+  },
+  "april215": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "api2"
+    ]
+  },
+  "samantha": {
+    "role": "moderator",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "carrie415": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "api2"
+    ]
+  },
+  "derek": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "audrey": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server4",
+      "server1",
+      "api3",
+      "storage1"
+    ]
+  },
+  "rhonda423": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "storage2",
+      "server5",
+      "api2"
+    ]
+  },
+  "wendy": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "api1"
+    ]
+  },
+  "elizabeth184": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server3"
+    ]
+  },
+  "alexandria": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "api2",
+      "api3"
+    ]
+  },
+  "jennifer690": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "server2",
+      "server3",
+      "server1",
+      "db4"
+    ]
+  },
+  "cynthia": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "server5"
+    ]
+  },
+  "don": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "server5",
+      "storage3",
+      "storage1"
+    ]
+  },
+  "bridget": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "server5",
+      "api4"
+    ]
+  },
+  "cassandra": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "api3",
+      "api2",
+      "server4"
+    ]
+  },
+  "caleb": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage3"
+    ]
+  },
+  "kiara59": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "storage2",
+      "db4"
+    ]
+  },
+  "brett135": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "db4",
+      "server3",
+      "server2",
+      "api1"
+    ]
+  },
+  "lisa600": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "storage3",
+      "server5",
+      "server1",
+      "db5"
+    ]
+  },
+  "jason144": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "db4",
+      "db5",
+      "server5"
+    ]
+  },
+  "karen78": {
+    "role": "guest",
+    "resources": [
+      "server5"
+    ]
+  },
+  "derek18": {
+    "role": "moderator",
+    "resources": [
+      "server3"
+    ]
+  },
+  "edward29": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "storage3",
+      "api1",
+      "storage1"
+    ]
+  },
+  "katie": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "server1"
+    ]
+  },
+  "cynthia485": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "server1"
+    ]
+  },
+  "victor": {
+    "role": "admin",
+    "resources": [
+      "db1"
+    ]
+  },
+  "michael722": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "server4",
+      "db1"
+    ]
+  },
+  "nicole679": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "db1",
+      "server4",
+      "storage3"
+    ]
+  },
+  "david973": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "db2",
+      "storage3",
+      "db4"
+    ]
+  },
+  "jacqueline": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api3"
+    ]
+  },
+  "kara40": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "server3",
+      "db3",
+      "api4"
+    ]
+  },
+  "judy": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage3",
+      "db2",
+      "db5",
+      "db1"
+    ]
+  },
+  "rebecca297": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "api2",
+      "api1"
+    ]
+  },
+  "danielle473": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "server5",
+      "db1",
+      "db5",
+      "api3"
+    ]
+  },
+  "robert986": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "db4",
+      "server2",
+      "api1"
+    ]
+  },
+  "julia": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "server1",
+      "api2",
+      "server5",
+      "storage1"
+    ]
+  },
+  "melissa737": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "db2"
+    ]
+  },
+  "christopher535": {
+    "role": "admin",
+    "resources": [
+      "server3"
+    ]
+  },
+  "zachary": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "api4",
+      "db4",
+      "db3",
+      "server3"
+    ]
+  },
+  "erin": {
+    "role": "user",
+    "resources": [
+      "db4"
+    ]
+  },
+  "abigail": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "server5",
+      "api3",
+      "api1",
+      "storage2"
+    ]
+  },
+  "bradley": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "server2",
+      "storage1",
+      "db2"
+    ]
+  },
+  "karen584": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "server3",
+      "server1"
+    ]
+  },
+  "brian148": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "server3",
+      "storage1"
+    ]
+  },
+  "allen284": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "api3"
+    ]
+  },
+  "brittany826": {
+    "role": "moderator",
+    "resources": [
+      "api3"
+    ]
+  },
+  "michelle888": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "api4",
+      "db3",
+      "server5"
+    ]
+  },
+  "faith410": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "storage1"
+    ]
+  },
+  "guy": {
+    "role": "admin",
+    "resources": [
+      "api2"
+    ]
+  },
+  "jill": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api2",
+      "server2"
+    ]
+  },
+  "robert394": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "api3",
+      "api4",
+      "server3",
+      "server2"
+    ]
+  },
+  "nicole665": {
+    "role": "admin",
+    "resources": [
+      "db3"
+    ]
+  },
+  "anthony": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "db3",
+      "db1",
+      "server2"
+    ]
+  },
+  "mark654": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "api3"
+    ]
+  },
+  "wendy276": {
+    "role": "user",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "richard6": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "server2",
+      "db3"
+    ]
+  },
+  "alejandra": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "api2",
+      "api4",
+      "db5"
+    ]
+  },
+  "andrew772": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "jasmine": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "server2"
+    ]
+  },
+  "samantha325": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "storage2",
+      "db3",
+      "db2"
+    ]
+  },
+  "jack993": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server3",
+      "db5",
+      "db3",
+      "api2"
+    ]
+  },
+  "eric174": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "db4",
+      "api4",
+      "server5",
+      "server4"
+    ]
+  },
+  "samuel786": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "api4",
+      "storage1",
+      "db2"
+    ]
+  },
+  "carla": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db1"
+    ]
+  },
+  "raymond712": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db2",
+      "server1",
+      "api1"
+    ]
+  },
+  "john49": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api2",
+      "server4",
+      "db5"
+    ]
+  },
+  "lawrence": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "api3",
+      "db3",
+      "db1"
+    ]
+  },
+  "anna443": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "server4",
+      "storage1",
+      "db2",
+      "server1"
+    ]
+  },
+  "renee": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "api3",
+      "server3",
+      "server1"
+    ]
+  },
+  "miranda82": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "db4"
+    ]
+  },
+  "autumn": {
+    "role": "moderator",
+    "resources": [
+      "api3"
+    ]
+  },
+  "alexander33": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "server3",
+      "server1",
+      "db5"
+    ]
+  },
+  "danielle101": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "server4"
+    ]
+  },
+  "steven322": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "api1",
+      "server3"
+    ]
+  },
+  "emma553": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "db3",
+      "db1",
+      "db5",
+      "api1"
+    ]
+  },
+  "ronald891": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server3",
+      "api3",
+      "storage2"
+    ]
+  },
+  "rhonda828": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "db1",
+      "db5",
+      "api3"
+    ]
+  },
+  "martha": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "server2",
+      "server5",
+      "server4"
+    ]
+  },
+  "brandon82": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "thomas428": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "db5",
+      "api4",
+      "server1"
+    ]
+  },
+  "adam34": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "db3",
+      "storage1",
+      "server5",
+      "db1"
+    ]
+  },
+  "lindsey": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "db3",
+      "api3",
+      "server1",
+      "storage3"
+    ]
+  },
+  "elizabeth702": {
+    "role": "admin",
+    "resources": [
+      "api4"
+    ]
+  },
+  "phillip": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "storage3",
+      "server4"
+    ]
+  },
+  "debbie": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "storage2",
+      "db3"
+    ]
+  },
+  "darryl": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "api3",
+      "server2",
+      "server4"
+    ]
+  },
+  "alexis": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "db2",
+      "api3",
+      "db1"
+    ]
+  },
+  "keith27": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "storage2",
+      "api3",
+      "server4"
+    ]
+  },
+  "alexis95": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "db3",
+      "db4",
+      "server5"
+    ]
+  },
+  "thomas903": {
+    "role": "moderator",
+    "resources": [
+      "db3"
+    ]
+  },
+  "scott260": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db3",
+      "server5",
+      "db1",
+      "server2"
+    ]
+  },
+  "carl75": {
+    "role": "moderator",
+    "resources": [
+      "api3"
+    ]
+  },
+  "erica": {
+    "role": "user",
+    "resources": [
+      "api4"
+    ]
+  },
+  "erin802": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "api2"
+    ]
+  },
+  "jennifer473": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "api1",
+      "api3",
+      "server4"
+    ]
+  },
+  "cory": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "db4"
+    ]
+  },
+  "cassandra438": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "db5",
+      "api4",
+      "storage1",
+      "storage3"
+    ]
+  },
+  "ashley967": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "server2",
+      "api3",
+      "api1"
+    ]
+  },
+  "cheyenne": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "server3",
+      "storage3",
+      "storage1",
+      "db5"
+    ]
+  },
+  "nathan": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "api3",
+      "db3",
+      "server2"
+    ]
+  },
+  "krista": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "storage1",
+      "server2",
+      "db2",
+      "server5"
+    ]
+  },
+  "michele583": {
+    "role": "user",
+    "resources": [
+      "server4"
+    ]
+  },
+  "cindy": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "api1",
+      "server3"
+    ]
+  },
+  "elizabeth689": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "api2",
+      "api3",
+      "storage3",
+      "api1"
+    ]
+  },
+  "martha194": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "db1",
+      "storage3",
+      "server4"
+    ]
+  },
+  "matthew782": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "db1",
+      "storage2",
+      "db5",
+      "storage1"
+    ]
+  },
+  "robert556": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "api1",
+      "server3"
+    ]
+  },
+  "aaron": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "db1"
+    ]
+  },
+  "heather": {
+    "role": "moderator",
+    "resources": [
+      "api2"
+    ]
+  },
+  "michelle626": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "server4",
+      "api1",
+      "db4",
+      "db1"
+    ]
+  },
+  "jennifer853": {
+    "role": "moderator",
+    "resources": [
+      "db4"
+    ]
+  },
+  "george794": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "server1",
+      "api4"
+    ]
+  },
+  "rachel258": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "storage1",
+      "db5",
+      "server1",
+      "server2"
+    ]
+  },
+  "ashley69": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "api2"
+    ]
+  },
+  "justin435": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "server3",
+      "server2",
+      "api1"
+    ]
+  },
+  "david667": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "db2",
+      "server4"
+    ]
+  },
+  "richard637": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "server1",
+      "api2",
+      "db4"
+    ]
+  },
+  "lisa993": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "server1",
+      "db2",
+      "db3"
+    ]
+  },
+  "david623": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "db2",
+      "server3",
+      "storage3",
+      "api3"
+    ]
+  },
+  "chelsea60": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "storage3",
+      "api3",
+      "server4"
+    ]
+  },
+  "benjamin486": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api1",
+      "server4"
+    ]
+  },
+  "gloria": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "db4",
+      "storage2",
+      "api1"
+    ]
+  },
+  "jenna": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db5",
+      "storage3"
+    ]
+  },
+  "jessica144": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "api4",
+      "db5",
+      "server1",
+      "storage1"
+    ]
+  },
+  "ronnie": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "server4",
+      "storage3"
+    ]
+  },
+  "tiffany": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "api1",
+      "storage2",
+      "server1"
+    ]
+  },
+  "kyle": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "db2",
+      "storage1",
+      "db5"
+    ]
+  },
+  "jessica442": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "api2"
+    ]
+  },
+  "kathryn499": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api4",
+      "server5",
+      "db2"
+    ]
+  },
+  "andrew667": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "api3",
+      "api2",
+      "api1"
+    ]
+  },
+  "mary": {
+    "role": "moderator",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "shelby368": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "db4",
+      "db2"
+    ]
+  },
+  "rachael": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "db3"
+    ]
+  },
+  "michael150": {
+    "role": "guest",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "billy": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "server2",
+      "api4",
+      "api3"
+    ]
+  },
+  "ann": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "server5"
+    ]
+  },
+  "jesse762": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db2",
+      "storage1",
+      "db1"
+    ]
+  },
+  "darrell": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "db1",
+      "api1"
+    ]
+  },
+  "erika834": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server2"
+    ]
+  },
+  "keith252": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db4",
+      "api2"
+    ]
+  },
+  "susan579": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "server4",
+      "storage1"
+    ]
+  },
+  "lindsay": {
+    "role": "admin",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "david665": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "christina984": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "api1",
+      "db2",
+      "db3",
+      "storage3"
+    ]
+  },
+  "natalie": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "storage1",
+      "db3",
+      "db2"
+    ]
+  },
+  "lisa872": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "kelly499": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "server1"
+    ]
+  },
+  "katrina340": {
+    "role": "guest",
+    "resources": [
+      "db3"
+    ]
+  },
+  "linda966": {
+    "role": "user",
+    "resources": [
+      "server4"
+    ]
+  },
+  "erin138": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server5",
+      "server2"
+    ]
+  },
+  "stephanie797": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "db3"
+    ]
+  },
+  "stephanie76": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "jennifer902": {
+    "role": "guest",
+    "resources": [
+      "api4"
+    ]
+  },
+  "amanda769": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "db2",
+      "server5",
+      "storage3",
+      "server4"
+    ]
+  },
+  "christina979": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "server3",
+      "server4",
+      "server1"
+    ]
+  },
+  "teresa722": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api3",
+      "server4",
+      "api2",
+      "storage1"
+    ]
+  },
+  "michael268": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage3",
+      "storage2"
+    ]
+  },
+  "laura672": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "api4",
+      "api2",
+      "db1"
+    ]
+  },
+  "francis": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api1",
+      "server2"
+    ]
+  },
+  "brenda31": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "db2",
+      "storage3",
+      "api1"
+    ]
+  },
+  "amy57": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "server1",
+      "api2"
+    ]
+  },
+  "dana82": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "server2",
+      "db1"
+    ]
+  },
+  "aaron602": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "storage1",
+      "api3",
+      "db4"
+    ]
+  },
+  "susan623": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "db3",
+      "storage2"
+    ]
+  },
+  "justin418": {
+    "role": "admin",
+    "resources": [
+      "server4"
+    ]
+  },
+  "rodney798": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "db2",
+      "api1"
+    ]
+  },
+  "darryl108": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "db2",
+      "api2",
+      "db1",
+      "api1"
+    ]
+  },
+  "catherine": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "storage2",
+      "storage1",
+      "storage3"
+    ]
+  },
+  "brandon332": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api2",
+      "api3",
+      "db1",
+      "db3"
+    ]
+  },
+  "john702": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "db2",
+      "db4",
+      "db5",
+      "api3"
+    ]
+  },
+  "steven155": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "server3"
+    ]
+  },
+  "patrick516": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "db3",
+      "server2",
+      "api1"
+    ]
+  },
+  "chase": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server1"
+    ]
+  },
+  "spencer": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db4",
+      "api4",
+      "db5",
+      "server3"
+    ]
+  },
+  "jacob": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server3"
+    ]
+  },
+  "mark860": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "db1",
+      "db3"
+    ]
+  },
+  "elizabeth299": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "db5",
+      "db4",
+      "db1"
+    ]
+  },
+  "dawn": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "server1"
+    ]
+  },
+  "isaac639": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "api3",
+      "db1",
+      "server2",
+      "server5"
+    ]
+  },
+  "dustin245": {
+    "role": "guest",
+    "resources": [
+      "db1"
+    ]
+  },
+  "andrea370": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api2",
+      "api1"
+    ]
+  },
+  "beth777": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "server4",
+      "api4",
+      "api3"
+    ]
+  },
+  "amy168": {
+    "role": "moderator",
+    "resources": [
+      "api1",
+      "server3",
+      "db4"
+    ]
+  },
+  "james103": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "storage2",
+      "api3",
+      "api4",
+      "db5"
+    ]
+  },
+  "erin906": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "server5"
+    ]
+  },
+  "ryan242": {
+    "role": "user",
+    "resources": [
+      "server1"
+    ]
+  },
+  "amber850": {
+    "role": "user",
+    "resources": [
+      "db1"
+    ]
+  },
+  "katherine901": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "db5",
+      "server1"
+    ]
+  },
+  "jennifer694": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "db2",
+      "db1",
+      "storage1",
+      "api2"
+    ]
+  },
+  "cynthia476": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server1",
+      "db2"
+    ]
+  },
+  "donald612": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db3"
+    ]
+  },
+  "emily71": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "db5",
+      "db1",
+      "storage3"
+    ]
+  },
+  "danielle11": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "db5",
+      "api1",
+      "db2"
+    ]
+  },
+  "jessica743": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "storage3",
+      "server5",
+      "storage2"
+    ]
+  },
+  "denise299": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "server2",
+      "storage3",
+      "db5"
+    ]
+  },
+  "jacob564": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "api1",
+      "db2",
+      "storage2"
+    ]
+  },
+  "adam501": {
+    "role": "user",
+    "resources": [
+      "db5"
+    ]
+  },
+  "david148": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "db1",
+      "storage3"
+    ]
+  },
+  "tyler373": {
+    "role": "user",
+    "resources": [
+      "api2"
+    ]
+  },
+  "jacob833": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "storage2"
+    ]
+  },
+  "vanessa239": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "db4",
+      "db2",
+      "api3",
+      "storage3"
+    ]
+  },
+  "william29": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "api3",
+      "db3"
+    ]
+  },
+  "thomas624": {
+    "role": "admin",
+    "resources": [
+      "api3"
+    ]
+  },
+  "seth": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "api2",
+      "db1"
+    ]
+  },
+  "wesley698": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "db3",
+      "storage2"
+    ]
+  },
+  "maurice": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server3",
+      "db5",
+      "storage3"
+    ]
+  },
+  "debbie369": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "server4",
+      "server2",
+      "api4",
+      "storage1"
+    ]
+  },
+  "jacqueline656": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "storage3",
+      "db3",
+      "db5"
+    ]
+  },
+  "amanda182": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "server3",
+      "db4",
+      "api2",
+      "server4"
+    ]
+  },
+  "molly395": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "api1",
+      "server2",
+      "storage1"
+    ]
+  },
+  "julie325": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage3",
+      "api3",
+      "db3",
+      "server3"
+    ]
+  },
+  "teresa707": {
+    "role": "moderator",
+    "resources": [
+      "server2",
+      "db2",
+      "storage3",
+      "server5",
+      "db1"
+    ]
+  },
+  "carl512": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "api1",
+      "api2",
+      "db1",
+      "db2"
+    ]
+  },
+  "shane": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "api4",
+      "db2",
+      "db5",
+      "storage2"
+    ]
+  },
+  "michael441": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "api2",
+      "api1",
+      "db2",
+      "server1"
+    ]
+  },
+  "kenneth718": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "server2",
+      "api4"
+    ]
+  },
+  "sophia": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "server5",
+      "db4",
+      "db5"
+    ]
+  },
+  "stacy727": {
+    "role": "admin",
+    "resources": [
+      "api3"
+    ]
+  },
+  "brooke356": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "server2",
+      "api2",
+      "db1",
+      "storage1"
+    ]
+  },
+  "donald763": {
+    "role": "guest",
+    "resources": [
+      "api3"
+    ]
+  },
+  "karen650": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "cheyenne348": {
+    "role": "moderator",
+    "resources": [
+      "server4"
+    ]
+  },
+  "laura436": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "storage1"
+    ]
+  },
+  "zachary478": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "api2",
+      "server1",
+      "server5"
+    ]
+  },
+  "darren": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "storage3",
+      "api1",
+      "storage2"
+    ]
+  },
+  "allison": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "storage3",
+      "db4",
+      "api1"
+    ]
+  },
+  "michelle937": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "server2",
+      "api3",
+      "storage1",
+      "server5"
+    ]
+  },
+  "john893": {
+    "role": "admin",
+    "resources": [
+      "db3"
+    ]
+  },
+  "melissa94": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "storage3",
+      "storage2",
+      "api1"
+    ]
+  },
+  "luke": {
+    "role": "moderator",
+    "resources": [
+      "server4"
+    ]
+  },
+  "sharon693": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "db3"
+    ]
+  },
+  "kerri": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "server2",
+      "db4"
+    ]
+  },
+  "joshua208": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "server5",
+      "db3",
+      "server1"
+    ]
+  },
+  "eric808": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server3",
+      "api3",
+      "db1"
+    ]
+  },
+  "william977": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "api1",
+      "db4",
+      "db1",
+      "server3"
+    ]
+  },
+  "jerry23": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "storage2",
+      "db1"
+    ]
+  },
+  "michelle564": {
+    "role": "user",
+    "resources": [
+      "api2"
+    ]
+  },
+  "angela305": {
+    "role": "user",
+    "resources": [
+      "db1"
+    ]
+  },
+  "alan": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "storage2",
+      "api2",
+      "server1"
+    ]
+  },
+  "gavin": {
+    "role": "user",
+    "resources": [
+      "server3"
+    ]
+  },
+  "patrick734": {
+    "role": "admin",
+    "resources": [
+      "db2"
+    ]
+  },
+  "daniel725": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "server4",
+      "api2",
+      "server3",
+      "server5"
+    ]
+  },
+  "susan88": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "storage2",
+      "api1"
+    ]
+  },
+  "michael297": {
+    "role": "user",
+    "resources": [
+      "server4"
+    ]
+  },
+  "monica": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "storage2",
+      "db3"
+    ]
+  },
+  "derek972": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "server1"
+    ]
+  },
+  "adam858": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api1"
+    ]
+  },
+  "steven701": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "api3"
+    ]
+  },
+  "joseph779": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "api4",
+      "api1",
+      "server2",
+      "server1"
+    ]
+  },
+  "jose351": {
+    "role": "user",
+    "resources": [
+      "db3"
+    ]
+  },
+  "amber866": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "storage1",
+      "db4",
+      "db2",
+      "server1"
+    ]
+  },
+  "james781": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "db5"
+    ]
+  },
+  "amy405": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "server3",
+      "db5",
+      "storage3",
+      "server5"
+    ]
+  },
+  "amber909": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "api4",
+      "db4"
+    ]
+  },
+  "amanda173": {
+    "role": "user",
+    "resources": [
+      "db1",
+      "api2",
+      "server1",
+      "db3",
+      "storage2"
+    ]
+  },
+  "jordan427": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server4",
+      "storage2"
+    ]
+  },
+  "lisa909": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "api4",
+      "db3"
+    ]
+  },
+  "adrian": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "server2"
+    ]
+  },
+  "anthony731": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "storage3"
+    ]
+  },
+  "lawrence4": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "storage3",
+      "api2",
+      "storage2",
+      "db5"
+    ]
+  },
+  "robert165": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "storage2",
+      "db5"
+    ]
+  },
+  "amanda524": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "garrett": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server3",
+      "server1"
+    ]
+  },
+  "beth154": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "ruben": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "storage3",
+      "storage1"
+    ]
+  },
+  "michelle543": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "api4",
+      "storage2",
+      "storage1"
+    ]
+  },
+  "lauren908": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "server5",
+      "api3",
+      "api4"
+    ]
+  },
+  "jennifer505": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "storage1",
+      "api3"
+    ]
+  },
+  "julie102": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "db5",
+      "api4",
+      "storage1",
+      "server3"
+    ]
+  },
+  "amy506": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "api1"
+    ]
+  },
+  "shawn289": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "api2",
+      "server3",
+      "server2",
+      "db3"
+    ]
+  },
+  "patricia982": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "api3",
+      "db5",
+      "api4"
+    ]
+  },
+  "shelby891": {
+    "role": "admin",
+    "resources": [
+      "server4"
+    ]
+  },
+  "brian289": {
+    "role": "guest",
+    "resources": [
+      "server3"
+    ]
+  },
+  "christina576": {
+    "role": "admin",
+    "resources": [
+      "server1"
+    ]
+  },
+  "dawn49": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "storage3",
+      "db3",
+      "storage1",
+      "server1"
+    ]
+  },
+  "erin807": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "api4"
+    ]
+  },
+  "james506": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "server4",
+      "server3",
+      "db4",
+      "server5"
+    ]
+  },
+  "donna310": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage3",
+      "server2",
+      "api4",
+      "storage1"
+    ]
+  },
+  "ashley688": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "server2",
+      "storage1"
+    ]
+  },
+  "william473": {
+    "role": "user",
+    "resources": [
+      "db3"
+    ]
+  },
+  "sharon258": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "api2",
+      "server5",
+      "db5"
+    ]
+  },
+  "susan607": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "storage1"
+    ]
+  },
+  "james804": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "db5",
+      "db3",
+      "api4"
+    ]
+  },
+  "aaron221": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "derek39": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "server2",
+      "api4",
+      "db3",
+      "db2"
+    ]
+  },
+  "scott430": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "storage3",
+      "api2"
+    ]
+  },
+  "sharon718": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "api2",
+      "storage3",
+      "api1"
+    ]
+  },
+  "megan462": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "server2",
+      "api3",
+      "db4",
+      "api4"
+    ]
+  },
+  "matthew768": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "storage2",
+      "api2"
+    ]
+  },
+  "angela722": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "api4",
+      "server5",
+      "storage3",
+      "api1"
+    ]
+  },
+  "gina": {
+    "role": "user",
+    "resources": [
+      "server4"
+    ]
+  },
+  "timothy724": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "api3",
+      "server3",
+      "db3",
+      "db1"
+    ]
+  },
+  "claudia": {
+    "role": "guest",
+    "resources": [
+      "server2"
+    ]
+  },
+  "dennis271": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "api3",
+      "server3",
+      "server1"
+    ]
+  },
+  "thomas655": {
+    "role": "admin",
+    "resources": [
+      "db1"
+    ]
+  },
+  "marcia": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "db1"
+    ]
+  },
+  "catherine150": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "server1",
+      "storage2",
+      "server5",
+      "db5"
+    ]
+  },
+  "jerry224": {
+    "role": "moderator",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "hannah747": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db5",
+      "storage1",
+      "server1"
+    ]
+  },
+  "suzanne": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "db5",
+      "storage2",
+      "server1"
+    ]
+  },
+  "jon524": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "db2",
+      "storage2"
+    ]
+  },
+  "jared": {
+    "role": "admin",
+    "resources": [
+      "server2"
+    ]
+  },
+  "nicole503": {
+    "role": "guest",
+    "resources": [
+      "db3",
+      "server2"
+    ]
+  },
+  "richard998": {
+    "role": "admin",
+    "resources": [
+      "server4"
+    ]
+  },
+  "paul217": {
+    "role": "guest",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "samantha267": {
+    "role": "user",
+    "resources": [
+      "api3"
+    ]
+  },
+  "nicole890": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "server3"
+    ]
+  },
+  "gabriel": {
+    "role": "user",
+    "resources": [
+      "db5"
+    ]
+  },
+  "joseph387": {
+    "role": "moderator",
+    "resources": [
+      "db3"
+    ]
+  },
+  "john332": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "storage1",
+      "server1",
+      "db1",
+      "server3"
+    ]
+  },
+  "emily968": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "server5"
+    ]
+  },
+  "anthony891": {
+    "role": "moderator",
+    "resources": [
+      "server2"
+    ]
+  },
+  "sandra": {
+    "role": "user",
+    "resources": [
+      "server4"
+    ]
+  },
+  "justin747": {
+    "role": "moderator",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "jonathan710": {
+    "role": "guest",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "joshua435": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "storage1",
+      "server5"
+    ]
+  },
+  "jeremy889": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db5",
+      "api3",
+      "api4"
+    ]
+  },
+  "kaitlyn": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "storage2",
+      "db2",
+      "db1",
+      "api1"
+    ]
+  },
+  "matthew21": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "api3"
+    ]
+  },
+  "monica425": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "api2",
+      "storage2",
+      "server1"
+    ]
+  },
+  "michele154": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "api3"
+    ]
+  },
+  "matthew719": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "server5",
+      "server3",
+      "storage1"
+    ]
+  },
+  "kelly498": {
+    "role": "admin",
+    "resources": [
+      "db2"
+    ]
+  },
+  "paul958": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "db4"
+    ]
+  },
+  "samantha737": {
+    "role": "guest",
+    "resources": [
+      "db2"
+    ]
+  },
+  "mark257": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "server3",
+      "server1",
+      "api3",
+      "storage1"
+    ]
+  },
+  "marissa": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "storage3",
+      "server1"
+    ]
+  },
+  "michael186": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "api2",
+      "db5"
+    ]
+  },
+  "hannah568": {
+    "role": "user",
+    "resources": [
+      "api1"
+    ]
+  },
+  "joshua580": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage1",
+      "storage3",
+      "server4",
+      "api2"
+    ]
+  },
+  "patricia53": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "db3"
+    ]
+  },
+  "teresa478": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server4",
+      "db4",
+      "storage1",
+      "storage3"
+    ]
+  },
+  "brittney": {
+    "role": "moderator",
+    "resources": [
+      "db5"
+    ]
+  },
+  "corey": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "storage1",
+      "db4",
+      "storage2",
+      "api1"
+    ]
+  },
+  "james167": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db4",
+      "storage2"
+    ]
+  },
+  "nicholas437": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "api3",
+      "storage2",
+      "db5",
+      "server5"
+    ]
+  },
+  "joshua292": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "db3",
+      "storage2",
+      "db1"
+    ]
+  },
+  "gregory184": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "db5",
+      "storage3"
+    ]
+  },
+  "michael682": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "db1",
+      "db4"
+    ]
+  },
+  "vanessa367": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "server1",
+      "api1",
+      "api2"
+    ]
+  },
+  "ashley765": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "db5",
+      "db4",
+      "api2",
+      "api4"
+    ]
+  },
+  "david184": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "db3",
+      "server2"
+    ]
+  },
+  "ashley213": {
+    "role": "user",
+    "resources": [
+      "db3"
+    ]
+  },
+  "rachel827": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "server3",
+      "storage1",
+      "api2",
+      "server1"
+    ]
+  },
+  "jason926": {
+    "role": "admin",
+    "resources": [
+      "db3"
+    ]
+  },
+  "tony": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "storage1",
+      "api3",
+      "db2"
+    ]
+  },
+  "lisa457": {
+    "role": "guest",
+    "resources": [
+      "server1"
+    ]
+  },
+  "emily326": {
+    "role": "user",
+    "resources": [
+      "server1"
+    ]
+  },
+  "nathan565": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "storage2"
+    ]
+  },
+  "jeremy489": {
+    "role": "admin",
+    "resources": [
+      "api4"
+    ]
+  },
+  "keith831": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "db2",
+      "api1"
+    ]
+  },
+  "daniel71": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "api3",
+      "storage1"
+    ]
+  },
+  "jeffrey731": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "server3",
+      "api3"
+    ]
+  },
+  "alexander618": {
+    "role": "admin",
+    "resources": [
+      "api2",
+      "server4",
+      "db3",
+      "db5"
+    ]
+  },
+  "denise942": {
+    "role": "admin",
+    "resources": [
+      "server3"
+    ]
+  },
+  "david212": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server1",
+      "storage1",
+      "api4"
+    ]
+  },
+  "brian563": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "api1"
+    ]
+  },
+  "diana": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server3"
+    ]
+  },
+  "jennifer701": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db3"
+    ]
+  },
+  "kristin19": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db2"
+    ]
+  },
+  "maureen": {
+    "role": "guest",
+    "resources": [
+      "server3"
+    ]
+  },
+  "madison": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "server5",
+      "db3",
+      "db2"
+    ]
+  },
+  "tiffany979": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "server3",
+      "api3"
+    ]
+  },
+  "jeffrey422": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db1"
+    ]
+  },
+  "james448": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "server1"
+    ]
+  },
+  "michael522": {
+    "role": "guest",
+    "resources": [
+      "server3",
+      "storage2",
+      "server1",
+      "storage3",
+      "server5"
+    ]
+  },
+  "renee66": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "server3",
+      "api4",
+      "server1"
+    ]
+  },
+  "heather320": {
+    "role": "admin",
+    "resources": [
+      "api1"
+    ]
+  },
+  "cole": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "api3",
+      "server3"
+    ]
+  },
+  "donna451": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "db1",
+      "storage2",
+      "server1",
+      "api1"
+    ]
+  },
+  "andrew65": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "api3",
+      "storage2",
+      "storage3",
+      "server1"
+    ]
+  },
+  "aaron212": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db2",
+      "storage3"
+    ]
+  },
+  "justin910": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "server3",
+      "storage3",
+      "storage2"
+    ]
+  },
+  "justin327": {
+    "role": "admin",
+    "resources": [
+      "db4",
+      "storage2",
+      "storage3",
+      "server2"
+    ]
+  },
+  "sharon79": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "api4",
+      "db2"
+    ]
+  },
+  "pamela": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "api1"
+    ]
+  },
+  "sarah300": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "server4",
+      "db5",
+      "storage3"
+    ]
+  },
+  "jeremy226": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "api1",
+      "storage3",
+      "server2",
+      "db1"
+    ]
+  },
+  "elizabeth834": {
+    "role": "guest",
+    "resources": [
+      "server4"
+    ]
+  },
+  "lisa242": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "amanda213": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "db2",
+      "server3",
+      "api4"
+    ]
+  },
+  "jeffrey969": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "server1"
+    ]
+  },
+  "carrie104": {
+    "role": "moderator",
+    "resources": [
+      "server2"
+    ]
+  },
+  "christopher480": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "storage3"
+    ]
+  },
+  "mark486": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "db4",
+      "storage1",
+      "storage3",
+      "server3"
+    ]
+  },
+  "daniel352": {
+    "role": "moderator",
+    "resources": [
+      "api4",
+      "db1"
+    ]
+  },
+  "veronica": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "db5"
+    ]
+  },
+  "amy659": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "api1",
+      "server1",
+      "api3"
+    ]
+  },
+  "joseph982": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "db4"
+    ]
+  },
+  "raymond920": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "server2",
+      "server3",
+      "server5"
+    ]
+  },
+  "maria642": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "server5"
+    ]
+  },
+  "jessica834": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "db4",
+      "api2"
+    ]
+  },
+  "brandon396": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "api4",
+      "server2",
+      "db2"
+    ]
+  },
+  "michael988": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "server4",
+      "server3",
+      "db3"
+    ]
+  },
+  "shane274": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "server3"
+    ]
+  },
+  "brett856": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "db5",
+      "db2",
+      "api4",
+      "server1"
+    ]
+  },
+  "karen425": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage3",
+      "server2"
+    ]
+  },
+  "katrina296": {
+    "role": "moderator",
+    "resources": [
+      "db2"
+    ]
+  },
+  "anthony525": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "server2"
+    ]
+  },
+  "carol": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "storage2"
+    ]
+  },
+  "kendra339": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "api1",
+      "storage3"
+    ]
+  },
+  "joseph446": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "db1",
+      "server3",
+      "api1",
+      "storage2"
+    ]
+  },
+  "nathan839": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "server3",
+      "api2"
+    ]
+  },
+  "carlos": {
+    "role": "admin",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "alyssa": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "db2",
+      "server5",
+      "server2"
+    ]
+  },
+  "joseph608": {
+    "role": "user",
+    "resources": [
+      "db1"
+    ]
+  },
+  "kevin518": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "server5"
+    ]
+  },
+  "lisa96": {
+    "role": "user",
+    "resources": [
+      "server2"
+    ]
+  },
+  "jamie": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api2",
+      "api3",
+      "db5",
+      "storage3"
+    ]
+  },
+  "sheri": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "db3"
+    ]
+  },
+  "shawn707": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "db3",
+      "server5"
+    ]
+  },
+  "ebony": {
+    "role": "user",
+    "resources": [
+      "server2"
+    ]
+  },
+  "robert155": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "server3",
+      "storage3"
+    ]
+  },
+  "eric63": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "storage1",
+      "server1",
+      "server3"
+    ]
+  },
+  "ricardo": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server5",
+      "server3"
+    ]
+  },
+  "george817": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "server5"
+    ]
+  },
+  "kaitlyn368": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "db1",
+      "server1",
+      "storage3"
+    ]
+  },
+  "crystal": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "server5",
+      "server4",
+      "api3"
+    ]
+  },
+  "samuel476": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "db5",
+      "server1"
+    ]
+  },
+  "joseph87": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "server1",
+      "storage2",
+      "db2",
+      "api3"
+    ]
+  },
+  "laura581": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "db4"
+    ]
+  },
+  "dana839": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "storage3"
+    ]
+  },
+  "edward251": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "storage2",
+      "server2",
+      "storage3"
+    ]
+  },
+  "gregory545": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "api1",
+      "server4",
+      "db2",
+      "db5"
+    ]
+  },
+  "tammy914": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db1"
+    ]
+  },
+  "maria785": {
+    "role": "moderator",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "tiffany128": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "storage3"
+    ]
+  },
+  "rachel405": {
+    "role": "guest",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "logan": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "server2",
+      "server5"
+    ]
+  },
+  "aaron106": {
+    "role": "user",
+    "resources": [
+      "api2"
+    ]
+  },
+  "catherine650": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "server2"
+    ]
+  },
+  "william663": {
+    "role": "guest",
+    "resources": [
+      "db2"
+    ]
+  },
+  "gary168": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "server5",
+      "storage1",
+      "db3"
+    ]
+  },
+  "misty": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "db1"
+    ]
+  },
+  "david365": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db5"
+    ]
+  },
+  "bradley733": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "server2"
+    ]
+  },
+  "justin23": {
+    "role": "guest",
+    "resources": [
+      "storage3",
+      "server1",
+      "api4",
+      "server4"
+    ]
+  },
+  "stephanie689": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "storage2",
+      "server2"
+    ]
+  },
+  "gabriela": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server4"
+    ]
+  },
+  "jessica492": {
+    "role": "admin",
+    "resources": [
+      "api3"
+    ]
+  },
+  "matthew867": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server4",
+      "db4",
+      "api1"
+    ]
+  },
+  "david630": {
+    "role": "admin",
+    "resources": [
+      "db3"
+    ]
+  },
+  "amy299": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "server4",
+      "server1",
+      "db1",
+      "db4"
+    ]
+  },
+  "alicia": {
+    "role": "admin",
+    "resources": [
+      "api1"
+    ]
+  },
+  "savannah": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "lance": {
+    "role": "user",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "david500": {
+    "role": "admin",
+    "resources": [
+      "storage3",
+      "db4",
+      "db3",
+      "server3",
+      "server4"
+    ]
+  },
+  "daniel430": {
+    "role": "user",
+    "resources": [
+      "api3",
+      "db1",
+      "api2",
+      "storage2",
+      "server2"
+    ]
+  },
+  "sharon289": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "storage1",
+      "db5",
+      "db4",
+      "server4"
+    ]
+  },
+  "jason115": {
+    "role": "guest",
+    "resources": [
+      "api1",
+      "storage1",
+      "server5",
+      "server3"
+    ]
+  },
+  "kayla192": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "server2",
+      "api3",
+      "server5",
+      "storage1"
+    ]
+  },
+  "trevor": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "db1",
+      "db4",
+      "storage3",
+      "db5"
+    ]
+  },
+  "roger": {
+    "role": "user",
+    "resources": [
+      "server3",
+      "server5"
+    ]
+  },
+  "anne": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "db2",
+      "api1",
+      "db1",
+      "api4"
+    ]
+  },
+  "david109": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "db2",
+      "server2"
+    ]
+  },
+  "bryan406": {
+    "role": "moderator",
+    "resources": [
+      "api3",
+      "storage3",
+      "api4",
+      "server3"
+    ]
+  },
+  "lisa49": {
+    "role": "admin",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "jessica984": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "db4",
+      "server1"
+    ]
+  },
+  "david150": {
+    "role": "user",
+    "resources": [
+      "db5",
+      "server2",
+      "server4"
+    ]
+  },
+  "nichole": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "api4",
+      "server2",
+      "db2"
+    ]
+  },
+  "stephanie318": {
+    "role": "guest",
+    "resources": [
+      "server5"
+    ]
+  },
+  "jason880": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "db4",
+      "db3",
+      "api1"
+    ]
+  },
+  "barbara343": {
+    "role": "admin",
+    "resources": [
+      "db5",
+      "server3",
+      "api4"
+    ]
+  },
+  "casey108": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "storage1"
+    ]
+  },
+  "mark883": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "api4",
+      "storage1",
+      "api2"
+    ]
+  },
+  "katrina494": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "server3"
+    ]
+  },
+  "amanda495": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "api1",
+      "storage2",
+      "server3"
+    ]
+  },
+  "lauren602": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server2",
+      "storage1"
+    ]
+  },
+  "brianna": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "server3",
+      "api3"
+    ]
+  },
+  "joshua37": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "api2",
+      "db2",
+      "api1",
+      "storage2"
+    ]
+  },
+  "andrea742": {
+    "role": "guest",
+    "resources": [
+      "db4",
+      "storage2",
+      "api2"
+    ]
+  },
+  "marvin": {
+    "role": "moderator",
+    "resources": [
+      "server2",
+      "storage2"
+    ]
+  },
+  "nicholas955": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "storage2",
+      "server5",
+      "api4"
+    ]
+  },
+  "isaac961": {
+    "role": "user",
+    "resources": [
+      "server1"
+    ]
+  },
+  "stephanie539": {
+    "role": "moderator",
+    "resources": [
+      "db1",
+      "server1",
+      "server2"
+    ]
+  },
+  "frank664": {
+    "role": "moderator",
+    "resources": [
+      "server3"
+    ]
+  },
+  "joseph694": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "server2",
+      "api3",
+      "db1",
+      "db3"
+    ]
+  },
+  "laura897": {
+    "role": "moderator",
+    "resources": [
+      "storage1",
+      "db1"
+    ]
+  },
+  "lauren801": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server3",
+      "storage3",
+      "api1"
+    ]
+  },
+  "jordan903": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "db5"
+    ]
+  },
+  "gregory322": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "server2",
+      "storage2",
+      "api1"
+    ]
+  },
+  "devon": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "db4"
+    ]
+  },
+  "mitchell425": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "server3"
+    ]
+  },
+  "joseph610": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "storage2",
+      "db5"
+    ]
+  },
+  "paige": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "storage3",
+      "db3",
+      "db4"
+    ]
+  },
+  "lisa77": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "db5",
+      "api2",
+      "api3"
+    ]
+  },
+  "patricia388": {
+    "role": "moderator",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "taylor": {
+    "role": "guest",
+    "resources": [
+      "db1",
+      "api1",
+      "server2"
+    ]
+  },
+  "michael162": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "api2",
+      "server5"
+    ]
+  },
+  "heidi": {
+    "role": "admin",
+    "resources": [
+      "server4"
+    ]
+  },
+  "kathleen": {
+    "role": "admin",
+    "resources": [
+      "api3",
+      "server1"
+    ]
+  },
+  "kathleen976": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "storage1",
+      "db4",
+      "api3",
+      "server1"
+    ]
+  },
+  "jennifer995": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "db3",
+      "server2",
+      "db5",
+      "server3"
+    ]
+  },
+  "john184": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "storage1",
+      "storage3",
+      "api3"
+    ]
+  },
+  "shannon584": {
+    "role": "user",
+    "resources": [
+      "db2",
+      "server1"
+    ]
+  },
+  "kristin516": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "api3",
+      "storage2"
+    ]
+  },
+  "lindsay941": {
+    "role": "admin",
+    "resources": [
+      "db3",
+      "server1",
+      "server5",
+      "api4",
+      "server2"
+    ]
+  },
+  "clarence": {
+    "role": "user",
+    "resources": [
+      "api1",
+      "db1"
+    ]
+  },
+  "daniel615": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "storage3",
+      "server4",
+      "api1",
+      "server5"
+    ]
+  },
+  "daniel285": {
+    "role": "admin",
+    "resources": [
+      "db5"
+    ]
+  },
+  "jennifer514": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "db3"
+    ]
+  },
+  "tammy144": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db4",
+      "server4"
+    ]
+  },
+  "matthew84": {
+    "role": "moderator",
+    "resources": [
+      "api2",
+      "storage3",
+      "server1",
+      "db3"
+    ]
+  },
+  "susan837": {
+    "role": "moderator",
+    "resources": [
+      "api1"
+    ]
+  },
+  "christopher473": {
+    "role": "guest",
+    "resources": [
+      "server4",
+      "api3",
+      "db3",
+      "storage3",
+      "server5"
+    ]
+  },
+  "dawn289": {
+    "role": "admin",
+    "resources": [
+      "api1",
+      "server2",
+      "db2"
+    ]
+  },
+  "daniel112": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "db3",
+      "api4"
+    ]
+  },
+  "john395": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "db2",
+      "db4"
+    ]
+  },
+  "kathy852": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db5",
+      "storage1",
+      "server1",
+      "api3"
+    ]
+  },
+  "jason89": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "storage2",
+      "server3"
+    ]
+  },
+  "jordan631": {
+    "role": "guest",
+    "resources": [
+      "storage2",
+      "api3",
+      "api2"
+    ]
+  },
+  "regina": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "server2"
+    ]
+  },
+  "nathan937": {
+    "role": "user",
+    "resources": [
+      "storage3",
+      "server1",
+      "server4",
+      "api3"
+    ]
+  },
+  "joshua32": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "server2"
+    ]
+  },
+  "marcus": {
+    "role": "moderator",
+    "resources": [
+      "server2"
+    ]
+  },
+  "robert305": {
+    "role": "guest",
+    "resources": [
+      "api4",
+      "db4",
+      "server1"
+    ]
+  },
+  "austin535": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "storage3",
+      "api3",
+      "api2"
+    ]
+  },
+  "amanda545": {
+    "role": "admin",
+    "resources": [
+      "storage2",
+      "db3"
+    ]
+  },
+  "james542": {
+    "role": "admin",
+    "resources": [
+      "server5"
+    ]
+  },
+  "michael523": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "api1",
+      "db3",
+      "db4",
+      "db5"
+    ]
+  },
+  "sherry": {
+    "role": "moderator",
+    "resources": [
+      "server1",
+      "server4"
+    ]
+  },
+  "brandon43": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "server4",
+      "db3",
+      "server1",
+      "api3"
+    ]
+  },
+  "barry": {
+    "role": "admin",
+    "resources": [
+      "db2",
+      "db1"
+    ]
+  },
+  "joshua501": {
+    "role": "user",
+    "resources": [
+      "server5",
+      "storage3",
+      "db3",
+      "db2",
+      "db4"
+    ]
+  },
+  "andrew787": {
+    "role": "guest",
+    "resources": [
+      "server1",
+      "api3",
+      "server3",
+      "db2"
+    ]
+  },
+  "amanda683": {
+    "role": "admin",
+    "resources": [
+      "db2"
+    ]
+  },
+  "christopher250": {
+    "role": "moderator",
+    "resources": [
+      "server5",
+      "server3"
+    ]
+  },
+  "kevin284": {
+    "role": "guest",
+    "resources": [
+      "api2"
+    ]
+  },
+  "michael804": {
+    "role": "moderator",
+    "resources": [
+      "db4",
+      "storage1",
+      "storage3"
+    ]
+  },
+  "todd224": {
+    "role": "moderator",
+    "resources": [
+      "db3"
+    ]
+  },
+  "ryan457": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db5",
+      "server3",
+      "server5",
+      "db3"
+    ]
+  },
+  "tyler131": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db4",
+      "api4",
+      "db1",
+      "db5"
+    ]
+  },
+  "douglas": {
+    "role": "guest",
+    "resources": [
+      "server5"
+    ]
+  },
+  "shelby871": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "storage1"
+    ]
+  },
+  "danielle272": {
+    "role": "moderator",
+    "resources": [
+      "api2"
+    ]
+  },
+  "leslie856": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "server3",
+      "server5",
+      "db1"
+    ]
+  },
+  "darrell338": {
+    "role": "admin",
+    "resources": [
+      "storage1",
+      "api1",
+      "api2",
+      "server5",
+      "db4"
+    ]
+  },
+  "michael116": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db2",
+      "storage2",
+      "server1"
+    ]
+  },
+  "katherine912": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "kimberly513": {
+    "role": "admin",
+    "resources": [
+      "server1"
+    ]
+  },
+  "lisa698": {
+    "role": "moderator",
+    "resources": [
+      "db3",
+      "storage3"
+    ]
+  },
+  "amber37": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "db1",
+      "api1",
+      "server3",
+      "api2"
+    ]
+  },
+  "amanda556": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "db1"
+    ]
+  },
+  "amy646": {
+    "role": "moderator",
+    "resources": [
+      "storage2",
+      "server2",
+      "db4",
+      "api2",
+      "db3"
+    ]
+  },
+  "richard386": {
+    "role": "user",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "steven471": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "server1",
+      "storage1"
+    ]
+  },
+  "richard99": {
+    "role": "moderator",
+    "resources": [
+      "server4",
+      "db3",
+      "api3",
+      "db5"
+    ]
+  },
+  "brian778": {
+    "role": "guest",
+    "resources": [
+      "server2",
+      "storage3",
+      "api1",
+      "api3"
+    ]
+  },
+  "katherine994": {
+    "role": "guest",
+    "resources": [
+      "db5",
+      "db3",
+      "server2",
+      "server1"
+    ]
+  },
+  "joshua993": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "api1",
+      "server2",
+      "storage3",
+      "api2"
+    ]
+  },
+  "steve": {
+    "role": "user",
+    "resources": [
+      "storage2",
+      "server2"
+    ]
+  },
+  "joe": {
+    "role": "user",
+    "resources": [
+      "api2",
+      "server1",
+      "server3",
+      "api4",
+      "api3"
+    ]
+  },
+  "samantha390": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db2"
+    ]
+  },
+  "alexandra971": {
+    "role": "user",
+    "resources": [
+      "storage1",
+      "db2",
+      "api2",
+      "storage2",
+      "server3"
+    ]
+  },
+  "jeremy345": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api3",
+      "storage2",
+      "server1"
+    ]
+  },
+  "monica870": {
+    "role": "moderator",
+    "resources": [
+      "storage3",
+      "server2"
+    ]
+  },
+  "rebecca970": {
+    "role": "user",
+    "resources": [
+      "server2",
+      "server5",
+      "server3"
+    ]
+  },
+  "katie122": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "api1",
+      "db4"
+    ]
+  },
+  "rodney164": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "api2",
+      "server3"
+    ]
+  },
+  "jonathan893": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "db5",
+      "db3",
+      "api4",
+      "db1"
+    ]
+  },
+  "matthew533": {
+    "role": "admin",
+    "resources": [
+      "db1",
+      "server5",
+      "server3"
+    ]
+  },
+  "matthew954": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "db4"
+    ]
+  },
+  "michelle323": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "storage2",
+      "db1",
+      "server2"
+    ]
+  },
+  "carolyn": {
+    "role": "guest",
+    "resources": [
+      "db2",
+      "api1",
+      "db5",
+      "server2"
+    ]
+  },
+  "alec": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "server4"
+    ]
+  },
+  "chris": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "server4",
+      "server2"
+    ]
+  },
+  "travis536": {
+    "role": "guest",
+    "resources": [
+      "api3",
+      "db5",
+      "server1"
+    ]
+  },
+  "justin265": {
+    "role": "guest",
+    "resources": [
+      "server5",
+      "db2"
+    ]
+  },
+  "nicole977": {
+    "role": "guest",
+    "resources": [
+      "api1"
+    ]
+  },
+  "rebecca366": {
+    "role": "admin",
+    "resources": [
+      "server4",
+      "db3",
+      "api3",
+      "db1"
+    ]
+  },
+  "christopher874": {
+    "role": "guest",
+    "resources": [
+      "server4"
+    ]
+  },
+  "holly723": {
+    "role": "guest",
+    "resources": [
+      "api2",
+      "db3",
+      "server5",
+      "db2",
+      "server1"
+    ]
+  },
+  "anthony652": {
+    "role": "admin",
+    "resources": [
+      "server5",
+      "api2",
+      "api1"
+    ]
+  },
+  "ann388": {
+    "role": "user",
+    "resources": [
+      "server3"
+    ]
+  },
+  "lauren639": {
+    "role": "user",
+    "resources": [
+      "server5"
+    ]
+  },
+  "nancy49": {
+    "role": "user",
+    "resources": [
+      "api4",
+      "storage2",
+      "storage3"
+    ]
+  },
+  "anthony811": {
+    "role": "user",
+    "resources": [
+      "server4",
+      "api2",
+      "server3"
+    ]
+  },
+  "marc": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "storage1",
+      "server2",
+      "api1"
+    ]
+  },
+  "duane": {
+    "role": "admin",
+    "resources": [
+      "api4",
+      "server3"
+    ]
+  },
+  "ryan903": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "db2"
+    ]
+  },
+  "janet": {
+    "role": "admin",
+    "resources": [
+      "storage2"
+    ]
+  },
+  "samuel433": {
+    "role": "admin",
+    "resources": [
+      "storage1"
+    ]
+  },
+  "madison870": {
+    "role": "moderator",
+    "resources": [
+      "server3",
+      "db2",
+      "api2"
+    ]
+  },
+  "william205": {
+    "role": "admin",
+    "resources": [
+      "server3",
+      "api1"
+    ]
+  },
+  "vickie": {
+    "role": "guest",
+    "resources": [
+      "storage1",
+      "storage3",
+      "db2",
+      "api2",
+      "server1"
+    ]
+  },
+  "richard665": {
+    "role": "user",
+    "resources": [
+      "server1",
+      "db5"
+    ]
+  },
+  "john548": {
+    "role": "moderator",
+    "resources": [
+      "db5",
+      "storage3",
+      "server2",
+      "storage1",
+      "server3"
+    ]
+  },
+  "ashley513": {
+    "role": "admin",
+    "resources": [
+      "server1",
+      "db2"
+    ]
+  },
+  "david937": {
+    "role": "user",
+    "resources": [
+      "db4",
+      "server5",
+      "api4",
+      "db1"
+    ]
+  },
+  "tonya": {
+    "role": "admin",
+    "resources": [
+      "server2",
+      "storage1",
+      "server4",
+      "storage2",
+      "api4"
+    ]
+  },
+  "henry": {
+    "role": "admin",
+    "resources": [
+      "storage3"
+    ]
+  },
+  "kara143": {
+    "role": "user",
+    "resources": [
+      "db3",
+      "server3",
+      "server2"
+    ]
+  },
+  "kevin698": {
+    "role": "moderator",
+    "resources": [
+      "db2",
+      "api1",
+      "storage2",
+      "server4"
+    ]
+  }
+}
